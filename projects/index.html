@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Dr Marco Smit’s project milestones and weekly progress across clinical education and research.">
+<meta name="theme-color" content="#19332e">
+<title>Project dashboard | Dr Marco Smit</title>
+<link rel="stylesheet" href="dashboard.css">
+<script defer src="progress.js"></script>
+<script defer src="dashboard.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="../">DR MARCO SMIT</a><a href="../">Back to CV</a></nav></header>
+<main id="main" class="wrap">
+  <div class="hero">
+    <div><h1>Project dashboard</h1><p>Milestones and weekly progress across clinical education, software and research.</p></div>
+    <p class="asof">Latest update <time id="updated"></time></p>
+  </div>
+  <section aria-labelledby="timeline-heading">
+    <div class="section-head"><h2 id="timeline-heading">Milestone timeline</h2><label>Show <select id="filter"><option value="">All projects</option><option>Software</option><option>Research</option></select></label></div>
+    <p id="timeline-help" class="muted">Dated milestones are grouped by week. Outlined bars mark current work or the next planned milestone. Select a bar for project details and earlier milestones.</p>
+    <div class="timeline" tabindex="0" role="region" aria-label="Scrollable six-week milestone timeline" aria-describedby="timeline-help"><table id="timeline"></table></div>
+  </section>
+  <section aria-labelledby="details-heading"><h2 id="details-heading">Project milestones</h2><div id="projects"></div></section>
+  <section aria-labelledby="updates-heading"><h2 id="updates-heading">Weekly updates</h2><div id="updates"></div></section>
+  <noscript><p>Enable JavaScript to view the project timeline and updates.</p></noscript>
+</main>
+<footer class="wrap">Dr Marco Smit · Personal academic profile</footer>
+</body></html>

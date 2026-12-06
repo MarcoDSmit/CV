@@ -5,9 +5,9 @@ const projectProgress = {
       "id": "msr",
       "name": "MSR · Doctors Without Answers",
       "type": "Software",
-      "status": "Awaiting real-world testing",
+      "status": "Implementing feedback from first live quiz",
       "description": "A multiplayer clinical education quiz.",
-      "next": "Run a live intern session and record feedback on facilitation, pacing and usability.",
+      "next": "Implement the changes suggested by interns after the game and test them in a follow-up session.",
       "milestones": [
         [
           "Design",
@@ -46,8 +46,14 @@ const projectProgress = {
         ],
         [
           "Testing",
-          "Real-world session pending.",
-          "planned"
+          "Ran the quiz live for the first time with 25 interns. Feedback was overwhelmingly positive.",
+          "complete",
+          "2026-12-03"
+        ],
+        [
+          "Coding",
+          "Implementing changes suggested by interns after the game.",
+          "active"
         ]
       ]
     },
@@ -257,7 +263,7 @@ const projectProgress = {
     {
       "date": "2026-12-04",
       "notes": {
-        "msr": "Expanded the intern question bank with additional quiz sets. Real-world testing is still pending."
+        "msr": "Expanded the intern question bank with additional quiz sets. On Thursday, 3 December, 25 interns took part in the first live quiz and gave overwhelmingly positive feedback. Changes suggested after the game are being implemented."
       }
     }
   ]

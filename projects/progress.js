@@ -1,5 +1,5 @@
 const projectProgress = {
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "projects": [
     {
       "id": "msr",
@@ -37,6 +37,12 @@ const projectProgress = {
           "Team-paced rounds and typed solo play released.",
           "complete",
           "2026-11-30"
+        ],
+        [
+          "Data collection",
+          "Expanded the intern question bank by importing additional quiz sets.",
+          "complete",
+          "2026-12-02"
         ],
         [
           "Testing",
@@ -246,6 +252,12 @@ const projectProgress = {
         "pathogen-universe": "Information gathering and collation underway.",
         "dissertation": "Completed dissertation is being prepared for publication.",
         "ai-review": "Submitted for a January 2027 conference. Manuscript preparation continues."
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "notes": {
+        "msr": "Expanded the intern question bank with additional quiz sets. Real-world testing is still pending."
       }
     }
   ]

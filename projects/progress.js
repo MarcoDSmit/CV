@@ -277,10 +277,6 @@ const projectProgress = {
         [
           "GitHub repository",
           "https://github.com/MarcoDSmit/Scoping-Review"
-        ],
-        [
-          "Search the evidence map",
-          "https://marcodsmit.github.io/Scoping-Review/ai-id-micro-review/"
         ]
       ]
     }

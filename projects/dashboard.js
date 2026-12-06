@@ -102,7 +102,18 @@ function renderProjects(visible) {
       if (source) item.append(" ", link("Source", source));
       milestones.append(item);
     }
-    body.append(element("p", project.description), next, milestones);
+    body.append(element("p", project.description));
+    if (project.links?.length) {
+      const links = element("p");
+      project.links.forEach(([label, url], index) => {
+        if (index > 0) links.append(" · ");
+        const projectLink = link(label, url);
+        projectLink.setAttribute("aria-label", label + " — " + project.name);
+        links.append(projectLink);
+      });
+      body.append(links);
+    }
+    body.append(next, milestones);
     details.append(summary, body);
     container.append(details);
   }

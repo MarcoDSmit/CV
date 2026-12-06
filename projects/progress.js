@@ -55,6 +55,12 @@ const projectProgress = {
           "Implementing changes suggested by interns after the game.",
           "active"
         ]
+      ],
+      "links": [
+        [
+          "GitHub repository (private)",
+          "https://github.com/MarcoDSmit/doctors-without-answers"
+        ]
       ]
     },
     {
@@ -112,6 +118,16 @@ const projectProgress = {
           "Google Play beta testing underway.",
           "active"
         ]
+      ],
+      "links": [
+        [
+          "GitHub repository",
+          "https://github.com/MarcoDSmit/microbe"
+        ],
+        [
+          "Play on GitHub Pages",
+          "https://marcodsmit.github.io/microbe/"
+        ]
       ]
     },
     {
@@ -159,6 +175,16 @@ const projectProgress = {
           "Testing",
           "Review content and usability for the next release.",
           "planned"
+        ]
+      ],
+      "links": [
+        [
+          "GitHub repository",
+          "https://github.com/MarcoDSmit/pathogen-universe"
+        ],
+        [
+          "View on GitHub Pages",
+          "https://marcodsmit.github.io/pathogen-universe/"
         ]
       ]
     },
@@ -245,6 +271,16 @@ const projectProgress = {
           "Publication",
           "Submit the manuscript and respond to peer review.",
           "planned"
+        ]
+      ],
+      "links": [
+        [
+          "GitHub repository",
+          "https://github.com/MarcoDSmit/Scoping-Review"
+        ],
+        [
+          "Search the evidence map",
+          "https://marcodsmit.github.io/Scoping-Review/ai-id-micro-review/"
         ]
       ]
     }

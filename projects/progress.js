@@ -1,5 +1,5 @@
 const projectProgress = {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "projects": [
     {
       "id": "msr",
@@ -192,9 +192,9 @@ const projectProgress = {
       "id": "dissertation",
       "name": "MSc dissertation publication",
       "type": "Research",
-      "status": "Manuscript in preparation",
+      "status": "Priority for the next few weeks · Preparing journal submission",
       "description": "Study of the safety and cost-effectiveness of outpatient parenteral antimicrobial therapy (OPAT).",
-      "next": "Adapt the completed dissertation into a journal manuscript.",
+      "next": "Finalise the manuscript and submit it to a journal.",
       "milestones": [
         [
           "Design",
@@ -210,7 +210,7 @@ const projectProgress = {
         ],
         [
           "Manuscript",
-          "Journal manuscript in preparation.",
+          "Preparing the dissertation manuscript for journal submission.",
           "active"
         ],
         [
@@ -296,6 +296,12 @@ const projectProgress = {
       "date": "2026-12-04",
       "notes": {
         "msr": "Expanded the intern question bank with additional quiz sets. On Thursday, 3 December, 25 interns took part in the first live quiz and gave overwhelmingly positive feedback. Changes suggested after the game are being implemented."
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "notes": {
+        "dissertation": "The dissertation manuscript submission is the priority for the next few weeks."
       }
     }
   ]

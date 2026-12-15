@@ -1,5 +1,5 @@
 const projectProgress = {
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "projects": [
     {
       "id": "msr",
@@ -54,6 +54,12 @@ const projectProgress = {
           "Coding",
           "Implementing changes suggested by interns after the game.",
           "active"
+        ],
+        [
+          "Coding",
+          "Added quiz landing pages and an example game that runs in one browser.",
+          "complete",
+          "2026-12-06"
         ]
       ],
       "links": [
@@ -302,6 +308,12 @@ const projectProgress = {
       "date": "2026-12-06",
       "notes": {
         "dissertation": "The dissertation manuscript submission is the priority for the next few weeks."
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "notes": {
+        "msr": "Added quiz landing pages and an example game that runs in one browser."
       }
     }
   ]

@@ -1,13 +1,13 @@
 const projectProgress = {
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "projects": [
     {
       "id": "msr",
       "name": "MSR · Doctors Without Answers",
       "type": "Software",
-      "status": "Implementing feedback from first live quiz",
-      "description": "A multiplayer clinical education quiz.",
-      "next": "Implement the changes suggested by interns after the game and test them in a follow-up session.",
+      "status": "Quiz landing pages and demo available",
+      "description": "A multiplayer clinical quiz with team-paced rounds and a single-browser demo.",
+      "next": "Test the revised quiz with interns and collect feedback on the new landing pages.",
       "milestones": [
         [
           "Design",
@@ -73,7 +73,7 @@ const projectProgress = {
       "id": "microbe-wars",
       "name": "Microbe Wars",
       "type": "Software",
-      "status": "Google Play beta testing",
+      "status": "Beta testing",
       "description": "An asymmetrical card game for learning antimicrobial stewardship.",
       "next": "Collect beta feedback, prioritise fixes and retest the Android build.",
       "milestones": [
@@ -100,7 +100,7 @@ const projectProgress = {
         ],
         [
           "Deployment",
-          "CV records publication. Google Play listing preparation is also dated 20 November.",
+          "Published Microbe Wars.",
           "complete",
           "2026-11-20",
           "https://github.com/MarcoDSmit/CV/blob/main/index.html"
@@ -121,7 +121,7 @@ const projectProgress = {
         ],
         [
           "Testing",
-          "Google Play beta testing underway.",
+          "Beta testing underway.",
           "active"
         ]
       ],
@@ -140,8 +140,8 @@ const projectProgress = {
       "id": "pathogen-universe",
       "name": "Pathogen Universe",
       "type": "Software",
-      "status": "Gathering and collating information",
-      "description": "A reference project for organising microbiology information and its sources.",
+      "status": "Updated orbital navigation and reference panels",
+      "description": "An interactive microbiology atlas that groups organisms into galaxies and lets readers explore their reference entries.",
       "next": "Continue collecting sources and checking evidence and provenance for the next content release.",
       "milestones": [
         [
@@ -178,6 +178,13 @@ const projectProgress = {
           "https://github.com/MarcoDSmit/pathogen-universe/commit/7518275040b5d073666ef06fd36833d7454ab765"
         ],
         [
+          "Design",
+          "Restored orbital navigation through illustrated galaxies and fixed gaps in the organism reference panels. Added an Andromeda backdrop and six nebula images for individual sectors.",
+          "complete",
+          "2026-12-17",
+          "https://github.com/MarcoDSmit/pathogen-universe/commit/9f6d6b960cc7a1c438f459612ded491390e915a0"
+        ],
+        [
           "Testing",
           "Review content and usability for the next release.",
           "planned"
@@ -198,9 +205,9 @@ const projectProgress = {
       "id": "dissertation",
       "name": "MSc dissertation publication",
       "type": "Research",
-      "status": "Priority for the next few weeks · Preparing journal submission",
+      "status": "Manuscript 1 with co-authors for review",
       "description": "Study of the safety and cost-effectiveness of outpatient parenteral antimicrobial therapy (OPAT).",
-      "next": "Finalise the manuscript and submit it to a journal.",
+      "next": "Incorporate co-author feedback before submitting manuscript 1 to a journal.",
       "milestones": [
         [
           "Design",
@@ -216,7 +223,12 @@ const projectProgress = {
         ],
         [
           "Manuscript",
-          "Preparing the dissertation manuscript for journal submission.",
+          "Completed manuscript 1 and sent it to co-authors for review.",
+          "complete"
+        ],
+        [
+          "Co-author review",
+          "Awaiting feedback on manuscript 1.",
           "active"
         ],
         [
@@ -292,7 +304,7 @@ const projectProgress = {
       "date": "2026-12-02",
       "notes": {
         "msr": "Deployed and awaiting real-world testing.",
-        "microbe-wars": "Google Play beta testing underway.",
+        "microbe-wars": "Beta testing underway.",
         "pathogen-universe": "Information gathering and collation underway.",
         "dissertation": "Completed dissertation is being prepared for publication.",
         "ai-review": "Submitted for a January 2027 conference. Manuscript preparation continues."
@@ -314,6 +326,14 @@ const projectProgress = {
       "date": "2026-12-11",
       "notes": {
         "msr": "Added quiz landing pages and an example game that runs in one browser."
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "notes": {
+        "msr": "Each quiz now has a landing page. The example game lets users try a round in one browser without organising a multiplayer session.",
+        "pathogen-universe": "Restored orbital navigation through illustrated galaxies and fixed gaps in the organism reference panels. Added an Andromeda backdrop and six nebula images for individual sectors.",
+        "dissertation": "Completed manuscript 1 and sent it to co-authors for review."
       }
     }
   ]
